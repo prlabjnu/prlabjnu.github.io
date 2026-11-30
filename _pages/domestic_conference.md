@@ -17,7 +17,7 @@ nav: false
 <li>Jianxia Xue, 김수형, 김애라, 양형정, "현미경 초분광 담관암 영상 분할을 위한 잡음 제거 기반 공동 미세조정,"
 2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 7-8, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
 
-<li>김세희, 김수형, 양형정, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
+<li>김세희, 김수형, 양형정, "PTSD 음성 분류를 위한 발화 기반 입력 구성 비교: 동일,"
 2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 17-18, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
 
 <li>김세희, 김수형, 양형정, "마음 브리핑: 음성, 텍스트 기반 멀티모달 우울증 분류 및 상담 지원 시스템,"
@@ -1475,11 +1475,11 @@ pp. 205-214, 수안보호텔, 1992년.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEzOTM4Nzk1OTYsLTMyNTg5NDg3LDk0OD
-g4NTUwMCwtMjM5OTQ3OTAsMTAzODU3MDQwMywtMTE1MTM2NzU5
-MSwtNTAxMzk2ODI4LDY5NzMwODEwNywxOTUxNjM2NDcyLDc1Nz
-QwMTI2OCwzNjgxNTUxNDMsLTg2NDY5NTk4MCw2NTY3MTQ3NzAs
-MTI2MzYzNjA3NCwtNTU3NTI0NDMsLTE0NDc2OTEyOTksLTQ5Nj
-I0MDQ0MywtNjU2NzMyMDY1LC01OTkwOTQ5NDEsMjk3NzY2OTQy
-XX0=
+eyJoaXN0b3J5IjpbMTQ4NTUyNzIxMiwtMzI1ODk0ODcsOTQ4OD
+g1NTAwLC0yMzk5NDc5MCwxMDM4NTcwNDAzLC0xMTUxMzY3NTkx
+LC01MDEzOTY4MjgsNjk3MzA4MTA3LDE5NTE2MzY0NzIsNzU3ND
+AxMjY4LDM2ODE1NTE0MywtODY0Njk1OTgwLDY1NjcxNDc3MCwx
+MjYzNjM2MDc0LC01NTc1MjQ0MywtMTQ0NzY5MTI5OSwtNDk2Mj
+QwNDQzLC02NTY3MzIwNjUsLTU5OTA5NDk0MSwyOTc3NjY5NDJd
+fQ==
 -->
