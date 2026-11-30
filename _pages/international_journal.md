@@ -9,6 +9,9 @@ nav: false
 
 <ol class=space_list>
 
+<li>Trong-Nghia Nguyen, Soo-Hyung Kim*, Bo-Gun Kho, Van-Thien Luong, Hong-Hai Nguyen, Van-Thong Huynh, "AI-Driven Early Warning Systems in Emergency Care: Implementing a Multi-Gradient Network for Real-Time Clinical Deterioration Prediction,"
+<font color="ff00ff"><i>Journal of Medical Systems</i></font>, 
+
 
 <li>Ngumimi Karen Iyortsuun, Soonja Yeom, Min Jhon, Hyung-Jeong Yang, Seung-Won Kim, Ji-Eun Shin,
 and Soo-Hyung Kim,
@@ -933,11 +936,11 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTYyNDMzNjA1MCwtMTIyMzc1NzI5MSwxMD
-Q1MzM2MzQyLC0xNjIxMDQ3Mjk5LC0yMzMzOTUxMTAsNzM3NTk4
-ODM1LDE1OTk2MTE0MzAsMTQ4MTY3MjkxNywtNTMwMjMzMzIwLD
-E4MjU4OTgzNzksLTE1ODY1MDY5NTUsLTI2NDIwODI1NCwxMTEx
-NDQxNTc1LC0xMzMxNzE4NDk0LC0xNjgyNDk5MjI3LDMyMDI4ND
-k1OCwxMzI0MjU1MzI3LDc0MzIzMTk3NCwzOTcwNzAyMDcsMTE4
-MDE3ODE1OF19
+eyJoaXN0b3J5IjpbLTEwNjQzMDI4ODMsMTYyNDMzNjA1MCwtMT
+IyMzc1NzI5MSwxMDQ1MzM2MzQyLC0xNjIxMDQ3Mjk5LC0yMzMz
+OTUxMTAsNzM3NTk4ODM1LDE1OTk2MTE0MzAsMTQ4MTY3MjkxNy
+wtNTMwMjMzMzIwLDE4MjU4OTgzNzksLTE1ODY1MDY5NTUsLTI2
+NDIwODI1NCwxMTExNDQxNTc1LC0xMzMxNzE4NDk0LC0xNjgyND
+k5MjI3LDMyMDI4NDk1OCwxMzI0MjU1MzI3LDc0MzIzMTk3NCwz
+OTcwNzAyMDddfQ==
 -->
