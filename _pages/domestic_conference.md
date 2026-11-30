@@ -9,6 +9,12 @@ nav: false
 
 <ol class=space_list_kr>
 
+
+
+김응안 판, 양형정, 김수형, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
+2026 한국스마트미디어학회 추계학술대회 발표논문집
+
+
 <li>김세희, 김수형, 양형정, 김애라,
 "저자원 음성 PTSD 탐지를 위한 HuBERT 기반 피험자 단위 집계 전략 비교,"
 2026 한국컴퓨터종합학술대회 논문집 (KCC 2026), pp. 1168-1170, ICC 제주, 2026년 6월. (IITP대학원)
@@ -1454,11 +1460,11 @@ pp. 205-214, 수안보호텔, 1992년.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTMyNTg5NDg3LDk0ODg4NTUwMCwtMjM5OT
-Q3OTAsMTAzODU3MDQwMywtMTE1MTM2NzU5MSwtNTAxMzk2ODI4
-LDY5NzMwODEwNywxOTUxNjM2NDcyLDc1NzQwMTI2OCwzNjgxNT
-UxNDMsLTg2NDY5NTk4MCw2NTY3MTQ3NzAsMTI2MzYzNjA3NCwt
-NTU3NTI0NDMsLTE0NDc2OTEyOTksLTQ5NjI0MDQ0MywtNjU2Nz
-MyMDY1LC01OTkwOTQ5NDEsMjk3NzY2OTQyLDE2ODkyNDU2NDFd
-fQ==
+eyJoaXN0b3J5IjpbNTM4MDcyMzEwLC0zMjU4OTQ4Nyw5NDg4OD
+U1MDAsLTIzOTk0NzkwLDEwMzg1NzA0MDMsLTExNTEzNjc1OTEs
+LTUwMTM5NjgyOCw2OTczMDgxMDcsMTk1MTYzNjQ3Miw3NTc0MD
+EyNjgsMzY4MTU1MTQzLC04NjQ2OTU5ODAsNjU2NzE0NzcwLDEy
+NjM2MzYwNzQsLTU1NzUyNDQzLC0xNDQ3NjkxMjk5LC00OTYyND
+A0NDMsLTY1NjczMjA2NSwtNTk5MDk0OTQxLDI5Nzc2Njk0Ml19
+
 -->
