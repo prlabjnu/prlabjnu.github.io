@@ -20,7 +20,7 @@ nav: false
 <li>김응안 판, 양형정, 김수형, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
 2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 17-18, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
 
-<li>김응안 판, 양형정, 김수형, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
+<li>김세희, 김수형, 양형정, "마음 브리핑: 음성, 텍스트 기반 멀티모달 우울증 분류 및 상담 지원 시스템,"
 2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 17-18, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
 
 <li>김응안 판, 양형정, 김수형, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
@@ -1475,7 +1475,7 @@ pp. 205-214, 수안보호텔, 1992년.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTg3OTA0ODQxMiwtMzI1ODk0ODcsOTQ4OD
+eyJoaXN0b3J5IjpbLTk0MDc2MDQ3MSwtMzI1ODk0ODcsOTQ4OD
 g1NTAwLC0yMzk5NDc5MCwxMDM4NTcwNDAzLC0xMTUxMzY3NTkx
 LC01MDEzOTY4MjgsNjk3MzA4MTA3LDE5NTE2MzY0NzIsNzU3ND
 AxMjY4LDM2ODE1NTE0MywtODY0Njk1OTgwLDY1NjcxNDc3MCwx
