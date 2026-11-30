@@ -11,11 +11,11 @@ nav: false
 
 
 
-<li>김응안 판, 양형정, 김수형, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
+<li>이현건, 양형정, 김수형, "RGB와 스켈레톤의 후기 융합을 이용한 미세행동 인식 성능 향상,"
 2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 5-6, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
 
-<li>김응안 판, 양형정, 김수형, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
-2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 17-18, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
+<li>Jianxia Xue, 김수형, 김애라, 양형정, "현미경 초분광 담관암 영상 분할을 위한 잡음 제거 기반 공동 미세조정,"
+2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 7-8, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
 
 <li>김응안 판, 양형정, 김수형, "대화 감정 인식을 위한 대조 학습의 혼동 인식 손실 함수,"
 2026 한국스마트미디어학회 추계학술대회 발표논문집, pp. 17-18, 조선대학교, 2026년 11월.(인공지능융합대학원/ITRC)
@@ -1475,11 +1475,11 @@ pp. 205-214, 수안보호텔, 1992년.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNTA4MDc4NTAxLC0zMjU4OTQ4Nyw5NDg4OD
-U1MDAsLTIzOTk0NzkwLDEwMzg1NzA0MDMsLTExNTEzNjc1OTEs
-LTUwMTM5NjgyOCw2OTczMDgxMDcsMTk1MTYzNjQ3Miw3NTc0MD
-EyNjgsMzY4MTU1MTQzLC04NjQ2OTU5ODAsNjU2NzE0NzcwLDEy
-NjM2MzYwNzQsLTU1NzUyNDQzLC0xNDQ3NjkxMjk5LC00OTYyND
-A0NDMsLTY1NjczMjA2NSwtNTk5MDk0OTQxLDI5Nzc2Njk0Ml19
-
+eyJoaXN0b3J5IjpbLTg3OTA0ODQxMiwtMzI1ODk0ODcsOTQ4OD
+g1NTAwLC0yMzk5NDc5MCwxMDM4NTcwNDAzLC0xMTUxMzY3NTkx
+LC01MDEzOTY4MjgsNjk3MzA4MTA3LDE5NTE2MzY0NzIsNzU3ND
+AxMjY4LDM2ODE1NTE0MywtODY0Njk1OTgwLDY1NjcxNDc3MCwx
+MjYzNjM2MDc0LC01NTc1MjQ0MywtMTQ0NzY5MTI5OSwtNDk2Mj
+QwNDQzLC02NTY3MzIwNjUsLTU5OTA5NDk0MSwyOTc3NjY5NDJd
+fQ==
 -->
