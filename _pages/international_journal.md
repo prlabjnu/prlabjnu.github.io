@@ -29,7 +29,7 @@ and Soo-Hyung Kim,
 
 <li>Karina Kolmogortseva, Soo-Hyung Kim*, Soonja Yeom, Hyung-Jeong Yang, and Seung-Won Kim,
 "Emotion classification from keystroke dynamics: a dual-input deep learning approach,"
-<font color="ff00ff"><i>Scientific Reports</i></font>, Vol. 16, 41407, pp. 1-18, Aug. 2026. (IF: 4.9, Q1) (AI융합대학원/BRL3/ITRC)
+<font color="ff00ff"><i>Scientific Reports</i></font>, Vol. 16, 41407, pp. 1-18, Sep. 2026. (IF: 4.9, Q1) (AI융합대학원/BRL3/ITRC)
 
 
 <li>Battulga Ulziisaikhan, Trong-Nghia Nguyen, Soo-Hyung Kim,
@@ -934,11 +934,11 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjAyNzQ3NDY3NCwtMTQ5MDEwOTA5Niw3Mj
-E2OTgxNzAsNTEyOTc3MDM4LC0xMjYwOTk3NzE0LDE2MjQzMzYw
-NTAsLTEyMjM3NTcyOTEsMTA0NTMzNjM0MiwtMTYyMTA0NzI5OS
-wtMjMzMzk1MTEwLDczNzU5ODgzNSwxNTk5NjExNDMwLDE0ODE2
-NzI5MTcsLTUzMDIzMzMyMCwxODI1ODk4Mzc5LC0xNTg2NTA2OT
-U1LC0yNjQyMDgyNTQsMTExMTQ0MTU3NSwtMTMzMTcxODQ5NCwt
-MTY4MjQ5OTIyN119
+eyJoaXN0b3J5IjpbMTI1NDM4MDgzOSwyMDI3NDc0Njc0LC0xND
+kwMTA5MDk2LDcyMTY5ODE3MCw1MTI5NzcwMzgsLTEyNjA5OTc3
+MTQsMTYyNDMzNjA1MCwtMTIyMzc1NzI5MSwxMDQ1MzM2MzQyLC
+0xNjIxMDQ3Mjk5LC0yMzMzOTUxMTAsNzM3NTk4ODM1LDE1OTk2
+MTE0MzAsMTQ4MTY3MjkxNywtNTMwMjMzMzIwLDE4MjU4OTgzNz
+ksLTE1ODY1MDY5NTUsLTI2NDIwODI1NCwxMTExNDQxNTc1LC0x
+MzMxNzE4NDk0XX0=
 -->
