@@ -15,9 +15,6 @@ nav: false
 
 
 
-<li>Karina Kolmogortseva, Soo-Hyung Kim*, Soonja Yeom, Hyung-Jeong Yang, and Seung-Won Kim,
-"Emotion classification from keystroke dynamics: a dual-input deep learning approach,"
-<font color="ff00ff"><i>Scientific Reports</i></font>, 16: 41407, pp. 1-18, Aug. 2026. (IF: 4.9, Q1) (AI융합대학원/BRL3/ITRC)
 
 <li>Thanh Hoang Son Vo, Hyung-Jeong Yang, Soo-Hyung Kim, 
 "Emotionally Disentangled Talking Head Generation with Vector Quantization and Attention Fusion," 
@@ -31,6 +28,11 @@ and Soo-Hyung Kim,
 <li>Kim Ngan Phan , Soonja Yeom, Hyung-Jeong Yang, Seungwon Kim, Ji-eun Shin and Soo-Hyung Kim,
 "CoMA: Condition-Modulated Context–Knowledge Attention for Empathetic Dialogue Generation,"
 <font color="ff00ff"><i>Applied Science</i></font>, 16, 10009, pp. 1-21, Oct. 2026. (IF: 2.9, Q2) (AI융합대학원/ITRC)
+
+<li>Karina Kolmogortseva, Soo-Hyung Kim*, Soonja Yeom, Hyung-Jeong Yang, and Seung-Won Kim,
+"Emotion classification from keystroke dynamics: a dual-input deep learning approach,"
+<font color="ff00ff"><i>Scientific Reports</i></font>, 16: 41407, pp. 1-18, Aug. 2026. (IF: 4.9, Q1) (AI융합대학원/BRL3/ITRC)
+
 
 <li>Battulga Ulziisaikhan, Trong-Nghia Nguyen, Soo-Hyung Kim,
 "Band2CleanFormer: Integrating Band-Specific Processing and Inter-Band Attention for Robust EEG Denoising,"
@@ -934,11 +936,11 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE0OTAxMDkwOTYsNzIxNjk4MTcwLDUxMj
-k3NzAzOCwtMTI2MDk5NzcxNCwxNjI0MzM2MDUwLC0xMjIzNzU3
-MjkxLDEwNDUzMzYzNDIsLTE2MjEwNDcyOTksLTIzMzM5NTExMC
-w3Mzc1OTg4MzUsMTU5OTYxMTQzMCwxNDgxNjcyOTE3LC01MzAy
-MzMzMjAsMTgyNTg5ODM3OSwtMTU4NjUwNjk1NSwtMjY0MjA4Mj
-U0LDExMTE0NDE1NzUsLTEzMzE3MTg0OTQsLTE2ODI0OTkyMjcs
-MzIwMjg0OTU4XX0=
+eyJoaXN0b3J5IjpbMTQ3NzE2NjY4MiwtMTQ5MDEwOTA5Niw3Mj
+E2OTgxNzAsNTEyOTc3MDM4LC0xMjYwOTk3NzE0LDE2MjQzMzYw
+NTAsLTEyMjM3NTcyOTEsMTA0NTMzNjM0MiwtMTYyMTA0NzI5OS
+wtMjMzMzk1MTEwLDczNzU5ODgzNSwxNTk5NjExNDMwLDE0ODE2
+NzI5MTcsLTUzMDIzMzMyMCwxODI1ODk4Mzc5LC0xNTg2NTA2OT
+U1LC0yNjQyMDgyNTQsMTExMTQ0MTU3NSwtMTMzMTcxODQ5NCwt
+MTY4MjQ5OTIyN119
 -->
