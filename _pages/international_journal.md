@@ -10,10 +10,8 @@ nav: false
 <ol class=space_list>
 
 <li>Trong-Nghia Nguyen, Soo-Hyung Kim*, Bo-Gun Kho, Van-Thien Luong, Hong-Hai Nguyen, Van-Thong Huynh, "AI-Driven Early Warning Systems in Emergency Care: Implementing a Multi-Gradient Network for Real-Time Clinical Deterioration Prediction,"
-<font color="ff00ff"><i>Journal of Medical Systems</i></font>, 50(170), pp. 1-13, Dec. 2026.
+<font color="ff00ff"><i>Journal of Medical Systems</i></font>, Vol. 50, 170, pp. 1-13, Dec. 2026.
 (IF: 8.8, Q1) (AI융합대학원/ITRC)  (online)  
-
-
 
 
 <li>Thanh Hoang Son Vo, Hyung-Jeong Yang, Soo-Hyung Kim, 
@@ -27,11 +25,11 @@ and Soo-Hyung Kim,
 
 <li>Kim Ngan Phan , Soonja Yeom, Hyung-Jeong Yang, Seungwon Kim, Ji-eun Shin and Soo-Hyung Kim,
 "CoMA: Condition-Modulated Context–Knowledge Attention for Empathetic Dialogue Generation,"
-<font color="ff00ff"><i>Applied Science</i></font>, 16, 10009, pp. 1-21, Oct. 2026. (IF: 2.9, Q2) (AI융합대학원/ITRC)
+<font color="ff00ff"><i>Applied Science</i></font>, Vol. 16, 10009, pp. 1-21, Oct. 2026. (IF: 2.9, Q2) (AI융합대학원/ITRC)
 
 <li>Karina Kolmogortseva, Soo-Hyung Kim*, Soonja Yeom, Hyung-Jeong Yang, and Seung-Won Kim,
 "Emotion classification from keystroke dynamics: a dual-input deep learning approach,"
-<font color="ff00ff"><i>Scientific Reports</i></font>, 16: 41407, pp. 1-18, Aug. 2026. (IF: 4.9, Q1) (AI융합대학원/BRL3/ITRC)
+<font color="ff00ff"><i>Scientific Reports</i></font>, Vol. 16, 41407, pp. 1-18, Aug. 2026. (IF: 4.9, Q1) (AI융합대학원/BRL3/ITRC)
 
 
 <li>Battulga Ulziisaikhan, Trong-Nghia Nguyen, Soo-Hyung Kim,
@@ -936,7 +934,7 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTQ3NzE2NjY4MiwtMTQ5MDEwOTA5Niw3Mj
+eyJoaXN0b3J5IjpbMjAyNzQ3NDY3NCwtMTQ5MDEwOTA5Niw3Mj
 E2OTgxNzAsNTEyOTc3MDM4LC0xMjYwOTk3NzE0LDE2MjQzMzYw
 NTAsLTEyMjM3NTcyOTEsMTA0NTMzNjM0MiwtMTYyMTA0NzI5OS
 wtMjMzMzk1MTEwLDczNzU5ODgzNSwxNTk5NjExNDMwLDE0ODE2
