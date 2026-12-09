@@ -10,6 +10,11 @@ nav: false
 
 <ol class=space_list_kr>
 
+
+<li>손지영, 김수형,
+"디자인 이미지에 대한 Vision Transformer 특징의 계층별 유사도 분석,"
+스마트미디어저널, 15권 제11호, pp. 9-23, 2026년 11월.
+
 <li>Ngumimi Karen Iyortsuun, Soo-Hyung Kim, Soonja Yeom, Hyung-Jeong Yang, Aera Kim,
 "Event-Level Anxiety Detection from Short-Window Heart Rate Variability,"
 Journal of Information Processing Systems, 2026년 ９월. (accepted) (AI융합대학원/ITRC)
@@ -538,10 +543,10 @@ Journal of Korea Multimedia Society, 22권, 12호, pp.1376-1384, 2019년 12월. 
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMzc5OTk4NDU0LC0xOTI2MzU2NjU4LC0xNT
-U2ODI3ODUxLC0xMzkwNzMxMjE1LDIwMTYzNTIyMzAsLTE2NDA5
-ODgxNTEsMjA3NzE2MjU0NiwyMTM2MTkwNjUsLTgyOTYxMjg3MS
-wxNjYzNjk5NTA2LC0xODY2OTgyNTQ1LC0xNDQ3MzA5OTM4LC0x
-OTYyNTEzMzQxLC04NzU3OTEwMDgsLTU3OTQxNDUzMSwxMjE0Mj
-Q3MiwtMjM3Mjk2Mzk0XX0=
+eyJoaXN0b3J5IjpbLTE0MjQwNDEyODUsMzc5OTk4NDU0LC0xOT
+I2MzU2NjU4LC0xNTU2ODI3ODUxLC0xMzkwNzMxMjE1LDIwMTYz
+NTIyMzAsLTE2NDA5ODgxNTEsMjA3NzE2MjU0NiwyMTM2MTkwNj
+UsLTgyOTYxMjg3MSwxNjYzNjk5NTA2LC0xODY2OTgyNTQ1LC0x
+NDQ3MzA5OTM4LC0xOTYyNTEzMzQxLC04NzU3OTEwMDgsLTU3OT
+QxNDUzMSwxMjE0MjQ3MiwtMjM3Mjk2Mzk0XX0=
 -->
