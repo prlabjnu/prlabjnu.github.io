@@ -13,7 +13,7 @@ nav: false
 
 <li>손지영, 김수형,
 "디자인 이미지에 대한 Vision Transformer 특징의 계층별 유사도 분석,"
-스마트미디어저널, 15권 제11호, pp. 9-23, 2026년 11월.
+스마트미디어저널, 제15권 제11호, pp. 9-23, 2026년 11월.
 
 <li>Ngumimi Karen Iyortsuun, Soo-Hyung Kim, Soonja Yeom, Hyung-Jeong Yang, Aera Kim,
 "Event-Level Anxiety Detection from Short-Window Heart Rate Variability,"
@@ -25,7 +25,7 @@ Journal of Information Processing Systems, 2026년 ９월. (accepted) (AI융합�
 
 <li>서성찬, 김수형,
 "키보드 환경에서 키스트로크 인증을 위한 TypeFormer 구조 보완: Soft 마스킹 및 Set-Margin Triplet Loss 적용,"
-스마트미디어저널, 15권 제2호, pp. 87-96, 2026년 2월. (AI융합대학원/ITRC/BRL3)
+스마트미디어저널, 제15권 제2호, pp. 87-96, 2026년 2월. (AI융합대학원/ITRC/BRL3)
 
 <li>Ngumimi Karen Iyortsuun, 김수형, 염순자, 양형정, 김애라,
 "주요 우울장애를 위한 향상된 뇌파 일관성 분석: 교차 주파수 비율과 환자 이질성," 정보처리학회논문지, 제14권 제10호, pp. 785-795, 2025년 10월. (AI융합대학원/BRL3/ITRC)
@@ -543,10 +543,10 @@ Journal of Korea Multimedia Society, 22권, 12호, pp.1376-1384, 2019년 12월. 
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE0MjQwNDEyODUsMzc5OTk4NDU0LC0xOT
-I2MzU2NjU4LC0xNTU2ODI3ODUxLC0xMzkwNzMxMjE1LDIwMTYz
-NTIyMzAsLTE2NDA5ODgxNTEsMjA3NzE2MjU0NiwyMTM2MTkwNj
-UsLTgyOTYxMjg3MSwxNjYzNjk5NTA2LC0xODY2OTgyNTQ1LC0x
-NDQ3MzA5OTM4LC0xOTYyNTEzMzQxLC04NzU3OTEwMDgsLTU3OT
-QxNDUzMSwxMjE0MjQ3MiwtMjM3Mjk2Mzk0XX0=
+eyJoaXN0b3J5IjpbMTg5NjA1Njg3LDM3OTk5ODQ1NCwtMTkyNj
+M1NjY1OCwtMTU1NjgyNzg1MSwtMTM5MDczMTIxNSwyMDE2MzUy
+MjMwLC0xNjQwOTg4MTUxLDIwNzcxNjI1NDYsMjEzNjE5MDY1LC
+04Mjk2MTI4NzEsMTY2MzY5OTUwNiwtMTg2Njk4MjU0NSwtMTQ0
+NzMwOTkzOCwtMTk2MjUxMzM0MSwtODc1NzkxMDA4LC01Nzk0MT
+Q1MzEsMTIxNDI0NzIsLTIzNzI5NjM5NF19
 -->
