@@ -10,14 +10,15 @@ nav: false
 
 <ol class=space_list_kr>
 
+<li>Ngumimi Karen Iyortsuun, Soo-Hyung Kim, Soonja Yeom, Hyung-Jeong Yang, Aera Kim,
+"Event-Level Anxiety Detection from Short-Window Heart Rate Variability,"
+Journal of Information Processing Systems, 2026년 12월. (to appear) (AI융합대학원/ITRC)
+
 
 <li>손지영, 김수형,
 "디자인 이미지에 대한 Vision Transformer 특징의 계층별 유사도 분석,"
 스마트미디어저널, 제15권 제11호, pp. 9-23, 2026년 11월.
 
-<li>Ngumimi Karen Iyortsuun, Soo-Hyung Kim, Soonja Yeom, Hyung-Jeong Yang, Aera Kim,
-"Event-Level Anxiety Detection from Short-Window Heart Rate Variability,"
-Journal of Information Processing Systems, 2026년 ９월. (accepted) (AI융합대학원/ITRC)
 
 <li>임지현, 이경민, 김수형, 양형정, 국민석, 
 "딥러닝 기반 교정 발치·비발치 결정 모델에서 학습 데이터 수 증가에 따른 성능 변화 분석,"
@@ -543,10 +544,10 @@ Journal of Korea Multimedia Society, 22권, 12호, pp.1376-1384, 2019년 12월. 
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTg5NjA1Njg3LDM3OTk5ODQ1NCwtMTkyNj
-M1NjY1OCwtMTU1NjgyNzg1MSwtMTM5MDczMTIxNSwyMDE2MzUy
-MjMwLC0xNjQwOTg4MTUxLDIwNzcxNjI1NDYsMjEzNjE5MDY1LC
-04Mjk2MTI4NzEsMTY2MzY5OTUwNiwtMTg2Njk4MjU0NSwtMTQ0
-NzMwOTkzOCwtMTk2MjUxMzM0MSwtODc1NzkxMDA4LC01Nzk0MT
-Q1MzEsMTIxNDI0NzIsLTIzNzI5NjM5NF19
+eyJoaXN0b3J5IjpbOTU1MDg3NjQsMzc5OTk4NDU0LC0xOTI2Mz
+U2NjU4LC0xNTU2ODI3ODUxLC0xMzkwNzMxMjE1LDIwMTYzNTIy
+MzAsLTE2NDA5ODgxNTEsMjA3NzE2MjU0NiwyMTM2MTkwNjUsLT
+gyOTYxMjg3MSwxNjYzNjk5NTA2LC0xODY2OTgyNTQ1LC0xNDQ3
+MzA5OTM4LC0xOTYyNTEzMzQxLC04NzU3OTEwMDgsLTU3OTQxND
+UzMSwxMjE0MjQ3MiwtMjM3Mjk2Mzk0XX0=
 -->
