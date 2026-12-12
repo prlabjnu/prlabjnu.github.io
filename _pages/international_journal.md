@@ -11,7 +11,7 @@ nav: false
 
 <li>Jianxia Xue , Xiaojing Chen, Soo-Hyung Kim,
 "Noise-Aware Hierarchical Sparse Coding Network for Hyperspectral Image Denoising,"
-<font color="ff00ff"><i>Electronics</i></font>, Vol. 15, 5, pp. 1-26, Jan. 2026. (IF 2.6, Q2) (AI융합대학원/ITRC)
+<font color="ff00ff"><i>Electronics</i></font>, Vol. 15, 5823, pp. 1-35, Dec. 2026. (IF 2.6, Q2) (AI융합대학원/ITRC/AI스타펠로우십)
 
 
 <li>Trong-Nghia Nguyen, Soo-Hyung Kim*, Bo-Gun Kho, Van-Thien Luong, Hong-Hai Nguyen, Van-Thong Huynh, "AI-Driven Early Warning Systems in Emergency Care: Implementing a Multi-Gradient Network for Real-Time Clinical Deterioration Prediction,"
@@ -939,7 +939,7 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE4NDU3ODQ0NDcsMTI1NDM4MDgzOSwyMD
+eyJoaXN0b3J5IjpbLTE4NTkxOTQxOTksMTI1NDM4MDgzOSwyMD
 I3NDc0Njc0LC0xNDkwMTA5MDk2LDcyMTY5ODE3MCw1MTI5Nzcw
 MzgsLTEyNjA5OTc3MTQsMTYyNDMzNjA1MCwtMTIyMzc1NzI5MS
 wxMDQ1MzM2MzQyLC0xNjIxMDQ3Mjk5LC0yMzMzOTUxMTAsNzM3
