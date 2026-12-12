@@ -11,12 +11,12 @@ nav: false
 
 <li>Jianxia Xue , Xiaojing Chen, Soo-Hyung Kim,
 "Noise-Aware Hierarchical Sparse Coding Network for Hyperspectral Image Denoising,"
-<font color="ff00ff"><i>Electronics</i></font>, Vol. 15, 5823, pp. 1-35, Dec. 2026. (IF 2.9, Q2) (AI융합대학원/ITRC/AI스타펠로우십)
+<font color="ff00ff"><i>Electronics</i></font>, Vol. 15, 5823, pp. 1-35, Dec. 2026. (IF 2.9, Q2) (AI스타펠로우십/ITRC/AI융합대학원)
 
 
 <li>Trong-Nghia Nguyen, Soo-Hyung Kim*, Bo-Gun Kho, Van-Thien Luong, Hong-Hai Nguyen, Van-Thong Huynh, "AI-Driven Early Warning Systems in Emergency Care: Implementing a Multi-Gradient Network for Real-Time Clinical Deterioration Prediction,"
 <font color="ff00ff"><i>Journal of Medical Systems</i></font>, Vol. 50, 170, pp. 1-13, Dec. 2026.
-(IF: 8.8, Q1) (AI융합대학원/ITRC)  (online)  
+(IF: 8.8, Q1) (AI융합대학원/ITRC)
 
 
 <li>Thanh Hoang Son Vo, Hyung-Jeong Yang, Soo-Hyung Kim, 
@@ -939,11 +939,11 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE3NjQyOTU3MzgsMTI1NDM4MDgzOSwyMD
-I3NDc0Njc0LC0xNDkwMTA5MDk2LDcyMTY5ODE3MCw1MTI5Nzcw
-MzgsLTEyNjA5OTc3MTQsMTYyNDMzNjA1MCwtMTIyMzc1NzI5MS
-wxMDQ1MzM2MzQyLC0xNjIxMDQ3Mjk5LC0yMzMzOTUxMTAsNzM3
-NTk4ODM1LDE1OTk2MTE0MzAsMTQ4MTY3MjkxNywtNTMwMjMzMz
-IwLDE4MjU4OTgzNzksLTE1ODY1MDY5NTUsLTI2NDIwODI1NCwx
-MTExNDQxNTc1XX0=
+eyJoaXN0b3J5IjpbNzQ1MjY3OTU4LDEyNTQzODA4MzksMjAyNz
+Q3NDY3NCwtMTQ5MDEwOTA5Niw3MjE2OTgxNzAsNTEyOTc3MDM4
+LC0xMjYwOTk3NzE0LDE2MjQzMzYwNTAsLTEyMjM3NTcyOTEsMT
+A0NTMzNjM0MiwtMTYyMTA0NzI5OSwtMjMzMzk1MTEwLDczNzU5
+ODgzNSwxNTk5NjExNDMwLDE0ODE2NzI5MTcsLTUzMDIzMzMyMC
+wxODI1ODk4Mzc5LC0xNTg2NTA2OTU1LC0yNjQyMDgyNTQsMTEx
+MTQ0MTU3NV19
 -->
