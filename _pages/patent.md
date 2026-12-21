@@ -396,7 +396,8 @@ Block Clustering을 이용한 관심영역기반 자동객체분할방법 및 �
 
 
 ### 프로그램등록 (Program Registration)
-
+<br>
+<br>
 
 <li>김수형, 정희용, 김세희, 박현주, 박한음, <br>
 문서 기반 맞춤형 학사업무 지원 멀티 에이전트 인공지능 시스템<br>
@@ -735,11 +736,11 @@ CT 영상에서 폐색전증을 검출하기 위한 시스템,<br>
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNTc3NzgzODE4LDYzNTM0Mjk0MywtMTUwMT
-A4NTc0NSwtMTEzMjI4OTAyOCwtMTgxMTgwMjAzNCwtMTM5MzA3
-OTcxNywtMjkyMDUwMDksLTg4NDA1MjY2NSwtMjE0Mzk0OTQwMi
-wtODY1OTgxNzU4LDk4NTcxNTA0OCwtMTQ4NDA5NzE2NywyMDU3
-ODA3OTc0LC0xMzQzNzQ4NTc1LDEwMDQxODMzMjcsLTgwNjg2Mj
-QwNSw5MDc5NzQ2MywxNTk2MTI0NjQ5LC03MjM0NDEwMjUsNzU1
-MTU2MDU3XX0=
+eyJoaXN0b3J5IjpbLTU0NTQ2NDE5Miw2MzUzNDI5NDMsLTE1MD
+EwODU3NDUsLTExMzIyODkwMjgsLTE4MTE4MDIwMzQsLTEzOTMw
+Nzk3MTcsLTI5MjA1MDA5LC04ODQwNTI2NjUsLTIxNDM5NDk0MD
+IsLTg2NTk4MTc1OCw5ODU3MTUwNDgsLTE0ODQwOTcxNjcsMjA1
+NzgwNzk3NCwtMTM0Mzc0ODU3NSwxMDA0MTgzMzI3LC04MDY4Nj
+I0MDUsOTA3OTc0NjMsMTU5NjEyNDY0OSwtNzIzNDQxMDI1LDc1
+NTE1NjA1N119
 -->
