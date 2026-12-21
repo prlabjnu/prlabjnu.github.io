@@ -400,6 +400,7 @@ Block Clustering을 이용한 관심영역기반 자동객체분할방법 및 �
 <li>김수형, 정희용, 김세희, 박현주, 박한음, <br>
 문서 기반 맞춤형 학사업무 지원 멀티 에이전트 인공지능 시스템<br>
 등록번호: C-2026-069758 (2026. 12. 16일) (AI융합대학원)
+</li>
 
 
 <li>김수형, 바툴가,<br>
@@ -733,7 +734,7 @@ CT 영상에서 폐색전증을 검출하기 위한 시스템,<br>
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTU1NjM3NDE0Niw2MzUzNDI5NDMsLTE1MD
+eyJoaXN0b3J5IjpbLTYwMzcwMTg1OCw2MzUzNDI5NDMsLTE1MD
 EwODU3NDUsLTExMzIyODkwMjgsLTE4MTE4MDIwMzQsLTEzOTMw
 Nzk3MTcsLTI5MjA1MDA5LC04ODQwNTI2NjUsLTIxNDM5NDk0MD
 IsLTg2NTk4MTc1OCw5ODU3MTUwNDgsLTE0ODQwOTcxNjcsMjA1
