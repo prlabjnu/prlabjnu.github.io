@@ -394,8 +394,8 @@ Block Clustering을 이용한 관심영역기반 자동객체분할방법 및 �
 
 
 
-
-### 프로그램등록 (Program Registration)
+<br><br>
+<font color="ff00ff"> <b>프로그램등록 (Program Registration)</b></font>
 <br><br>
 
 <li>김수형, 정희용, 김세희, 박현주, 박한음, <br>
@@ -735,7 +735,7 @@ CT 영상에서 폐색전증을 검출하기 위한 시스템,<br>
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTg0NTM3MDUxNCwtMTUxNDY4ODk2NCw2Mz
+eyJoaXN0b3J5IjpbLTgyNTA1MjEyOSwtMTUxNDY4ODk2NCw2Mz
 UzNDI5NDMsLTE1MDEwODU3NDUsLTExMzIyODkwMjgsLTE4MTE4
 MDIwMzQsLTEzOTMwNzk3MTcsLTI5MjA1MDA5LC04ODQwNTI2Nj
 UsLTIxNDM5NDk0MDIsLTg2NTk4MTc1OCw5ODU3MTUwNDgsLTE0
