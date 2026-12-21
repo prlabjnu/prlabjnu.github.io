@@ -70,6 +70,7 @@ Patent Application No.: 7-185824('95. 7. 21),
 <li> 김수형, 요춘 구미미 카렌, 양형정, 김승원, 신지은, <br>
 시암 네트워크를 이용하여 우울증을 탐지하는 뇌파 기반 우울증 탐지 장치 및 그 제어 방법<br>
 출원번호: 10-2026-0002546 (2026.01.07)  (BRL3/인공지능융합대학원/ITRC)<br>
+</li>
 
 <li> 김수형, 트롱기아, 고보건, 이귀상, 양형정, <br>
 생체신호 모니터링에 의한 병원응급환자 신속대응 시스템 및 방법<br>
@@ -734,11 +735,11 @@ CT 영상에서 폐색전증을 검출하기 위한 시스템,<br>
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTYwMzcwMTg1OCw2MzUzNDI5NDMsLTE1MD
-EwODU3NDUsLTExMzIyODkwMjgsLTE4MTE4MDIwMzQsLTEzOTMw
-Nzk3MTcsLTI5MjA1MDA5LC04ODQwNTI2NjUsLTIxNDM5NDk0MD
-IsLTg2NTk4MTc1OCw5ODU3MTUwNDgsLTE0ODQwOTcxNjcsMjA1
-NzgwNzk3NCwtMTM0Mzc0ODU3NSwxMDA0MTgzMzI3LC04MDY4Nj
-I0MDUsOTA3OTc0NjMsMTU5NjEyNDY0OSwtNzIzNDQxMDI1LDc1
-NTE1NjA1N119
+eyJoaXN0b3J5IjpbNTc3NzgzODE4LDYzNTM0Mjk0MywtMTUwMT
+A4NTc0NSwtMTEzMjI4OTAyOCwtMTgxMTgwMjAzNCwtMTM5MzA3
+OTcxNywtMjkyMDUwMDksLTg4NDA1MjY2NSwtMjE0Mzk0OTQwMi
+wtODY1OTgxNzU4LDk4NTcxNTA0OCwtMTQ4NDA5NzE2NywyMDU3
+ODA3OTc0LC0xMzQzNzQ4NTc1LDEwMDQxODMzMjcsLTgwNjg2Mj
+QwNSw5MDc5NzQ2MywxNTk2MTI0NjQ5LC03MjM0NDEwMjUsNzU1
+MTU2MDU3XX0=
 -->
