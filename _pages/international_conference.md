@@ -12,13 +12,21 @@ nav: false
 
 <ol class=space_list>
 
+<li>Sehee Kim, H.J. Yang, Soo-Hyung Kim,
+"Shared Prototypes for Multimodal PTSD Screening from Clinical Interviews,"
+<i>Proc. 2026 Int. Conf. Digital Contents(DigiCon 2026), pp. 146-150, Jeju, Korea, Dec. 2026. (AI융합대학원)
+
+<li>Hoang-Son Vo, Karina Kolmogortseva, Ngumimi Karen Iyortsuun, Hong-Duyen Vo, Soo-Hyung Kim,
+"GlobalizeEd: An Editable Multimodal Translation Pipeline for Cross-Lingual Academic Lectures,"
+ACM Multimedia Asia(MMAsia 2026), Hanoi, Vietnam, Dec. 2026. (ITRC/AI융합대학원)
+
 
 <li>Hoang-Son Vo, Karina Kolmogortseva, Ngumimi Karen Iyortsuun, Hong-Duyen Vo, Soo-Hyung Kim, "GlobalizeEd: An Editable Multimodal Translation Pipeline for Cross-Lingual Academic Lectures,"
 <i>ACM Multimedia Asia</i>, Hanoi, Vietnam, Dec. 2026.  (AI융합대학원/ITRC)  (accepted)
 
 <li>Bui Van Hung, Hoang-Son Vo, Mai Duc Minh Huy, Dang Thanh Vu, Soo-Hyung Kim,
 "MultiFlow: Vision-Driven Multimodal fMRI Encoding via Stimulus-Informed Source Flow Matching,"
-<i><font color="ff00ff">37th British Machine Vision Conference</font></i> (BMVC 2026), Lancaster,  UK, Nov. 2026. (AI융합대학원/ITRC) (accepted)
+<i><font color="ff00ff">37th British Machine Vision Conference</font></i> (BMVC 2026), Lancaster,  UK, Nov. 2026. (ITRC/AI융합대학원)
 
 <li>Bui Van Hung, Dang Thanh Vu, Hoang-Son Vo, Mai Duc Minh Huy, Mai Tien Dung, Quoc-Tien Nguyen, Hyung-Jeong Yang, and Soo-Hyung Kim,
 "Conditional Flow Matching for Local Synthesis of Healthy Brain Tissue in 3D MRI,"
@@ -1202,11 +1210,11 @@ Berkeley, USA, July 1993.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE2MTQ2ODI1OTAsLTIzNTQ1OTEwNSwtMT
-I3ODExMDg3NCwzMzM4MzEzMjIsLTY2NzAyOTA3OCwxMjIwNDY2
-MjIxLC0xMjYyMTU3ODU0LDQ0NDc3MzE0OCwtMTI3NTQxNDU5MC
-wxNDIyODUzNzMwLC0xODk5MDY1MTY0LC02NTIyMTA5MDYsLTE5
-MjM3MDg5MDksLTExODY5ODc3MzAsLTU4NDkzOTYyMywxMTg5Nj
-g1Njc1LC0xMTQ3Mjc0NDYyLDcyNDg3NDY5MiwtMTM3ODAxNjk3
-NCwxNjUyMjUzMTY5XX0=
+eyJoaXN0b3J5IjpbLTQ3NzE0MjgzMCwtMTYxNDY4MjU5MCwtMj
+M1NDU5MTA1LC0xMjc4MTEwODc0LDMzMzgzMTMyMiwtNjY3MDI5
+MDc4LDEyMjA0NjYyMjEsLTEyNjIxNTc4NTQsNDQ0NzczMTQ4LC
+0xMjc1NDE0NTkwLDE0MjI4NTM3MzAsLTE4OTkwNjUxNjQsLTY1
+MjIxMDkwNiwtMTkyMzcwODkwOSwtMTE4Njk4NzczMCwtNTg0OT
+M5NjIzLDExODk2ODU2NzUsLTExNDcyNzQ0NjIsNzI0ODc0Njky
+LC0xMzc4MDE2OTc0XX0=
 -->
