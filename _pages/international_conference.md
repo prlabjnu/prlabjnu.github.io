@@ -31,7 +31,7 @@ nav: false
 
 <li>Bui Van Hung, Dang Thanh Vu, Hoang-Son Vo, Mai Duc Minh Huy, Mai Tien Dung, Quoc-Tien Nguyen, Hyung-Jeong Yang, and Soo-Hyung Kim,
 "Conditional Flow Matching for Local Synthesis of Healthy Brain Tissue in 3D MRI,"
-<i>BraTS 2026 Local Inpainting Challenge</i>, MICCAI 2026,  Strasbourg, France, Sep. 2026. (AI융합대학원/ITRC) 
+<i>BraTS 2026 Local Inpainting Challenge</i>, MICCAI 2026,  pp. 1-12, Strasbourg, France, Sep. 2026. (AI융합대학원/ITRC) 
  (<font color="0000ff">2nd Winner Award</font>)
 
 
@@ -1211,11 +1211,11 @@ Berkeley, USA, July 1993.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTQ5MDk5Nzg1MiwtMTYxNDY4MjU5MCwtMj
-M1NDU5MTA1LC0xMjc4MTEwODc0LDMzMzgzMTMyMiwtNjY3MDI5
-MDc4LDEyMjA0NjYyMjEsLTEyNjIxNTc4NTQsNDQ0NzczMTQ4LC
-0xMjc1NDE0NTkwLDE0MjI4NTM3MzAsLTE4OTkwNjUxNjQsLTY1
-MjIxMDkwNiwtMTkyMzcwODkwOSwtMTE4Njk4NzczMCwtNTg0OT
-M5NjIzLDExODk2ODU2NzUsLTExNDcyNzQ0NjIsNzI0ODc0Njky
-LC0xMzc4MDE2OTc0XX0=
+eyJoaXN0b3J5IjpbLTIwODk4ODA3MzUsLTE2MTQ2ODI1OTAsLT
+IzNTQ1OTEwNSwtMTI3ODExMDg3NCwzMzM4MzEzMjIsLTY2NzAy
+OTA3OCwxMjIwNDY2MjIxLC0xMjYyMTU3ODU0LDQ0NDc3MzE0OC
+wtMTI3NTQxNDU5MCwxNDIyODUzNzMwLC0xODk5MDY1MTY0LC02
+NTIyMTA5MDYsLTE5MjM3MDg5MDksLTExODY5ODc3MzAsLTU4ND
+kzOTYyMywxMTg5Njg1Njc1LC0xMTQ3Mjc0NDYyLDcyNDg3NDY5
+MiwtMTM3ODAxNjk3NF19
 -->
