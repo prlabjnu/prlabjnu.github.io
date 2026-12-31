@@ -9,6 +9,16 @@ nav: false
 
 <ol class=space_list>
 
+
+<li>Ngumimi Karen Iyortsuun, Soo-Hyung Kim, Soonja Yeom, Hyung-Jeong Yang, Aera Kim,
+"Event-Level Anxiety Detection from Short-Window Heart Rate Variability,"
+Journal of Information Processing Systems, 2026년 12월. (to appear) (AI융합대학원/ITRC)
+
+<li>Thanh Hoang Son Vo, Hyung-Jeong Yang, Soo-Hyung Kim, 
+"Emotionally Disentangled Talking Head Generation with Vector Quantization and Attention Fusion," 
+<font color="ff00ff"><i>IEEE MultiMedia</i></font>, vol. 33, no. 4, pp. 141-150, Oct.-Dec. 2026. (IF: 3.0, Q2) (AI융합대학원/BRL3)  
+
+
 <li>Jianxia Xue , Xiaojing Chen, Soo-Hyung Kim,
 "Noise-Aware Hierarchical Sparse Coding Network for Hyperspectral Image Denoising,"
 <font color="ff00ff"><i>Electronics</i></font>, Vol. 15, 5823, pp. 1-35, Dec. 2026. (IF 2.9, Q2) (AI스타펠로우십/ITRC/AI융합대학원)
@@ -19,9 +29,6 @@ nav: false
 (IF: 8.8, Q1) (AI융합대학원/ITRC)
 
 
-<li>Thanh Hoang Son Vo, Hyung-Jeong Yang, Soo-Hyung Kim, 
-"Emotionally Disentangled Talking Head Generation with Vector Quantization and Attention Fusion," 
-<font color="ff00ff"><i>IEEE MultiMedia</i></font>, DOI: 10.1109/MMUL.2026.3724384, pp. 1-10, Aug. 2026. (IF: 3.0, Q2) (AI융합대학원/BRL3)  
 
 <li>Ngumimi Karen Iyortsuun, Soonja Yeom, Min Jhon, Hyung-Jeong Yang, Seung-Won Kim, Ji-Eun Shin,
 and Soo-Hyung Kim,
@@ -939,11 +946,11 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNzQ1MjY3OTU4LDEyNTQzODA4MzksMjAyNz
-Q3NDY3NCwtMTQ5MDEwOTA5Niw3MjE2OTgxNzAsNTEyOTc3MDM4
-LC0xMjYwOTk3NzE0LDE2MjQzMzYwNTAsLTEyMjM3NTcyOTEsMT
-A0NTMzNjM0MiwtMTYyMTA0NzI5OSwtMjMzMzk1MTEwLDczNzU5
-ODgzNSwxNTk5NjExNDMwLDE0ODE2NzI5MTcsLTUzMDIzMzMyMC
-wxODI1ODk4Mzc5LC0xNTg2NTA2OTU1LC0yNjQyMDgyNTQsMTEx
-MTQ0MTU3NV19
+eyJoaXN0b3J5IjpbLTEyODU1NzExNDAsNzQ1MjY3OTU4LDEyNT
+QzODA4MzksMjAyNzQ3NDY3NCwtMTQ5MDEwOTA5Niw3MjE2OTgx
+NzAsNTEyOTc3MDM4LC0xMjYwOTk3NzE0LDE2MjQzMzYwNTAsLT
+EyMjM3NTcyOTEsMTA0NTMzNjM0MiwtMTYyMTA0NzI5OSwtMjMz
+Mzk1MTEwLDczNzU5ODgzNSwxNTk5NjExNDMwLDE0ODE2NzI5MT
+csLTUzMDIzMzMyMCwxODI1ODk4Mzc5LC0xNTg2NTA2OTU1LC0y
+NjQyMDgyNTRdfQ==
 -->
