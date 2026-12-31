@@ -12,7 +12,7 @@ nav: false
 
 <li>Ngumimi Karen Iyortsuun, Soo-Hyung Kim, Soonja Yeom, Hyung-Jeong Yang, Aera Kim,
 "Event-Level Anxiety Detection from Short-Window Heart Rate Variability,"
-Journal of Information Processing Systems, 2026년 12월. (to appear) (AI융합대학원/ITRC)
+<i>Journal of Information Processing Systems</i>, Vol. 22, No. 6, 2026년 12월. (to appear) (AI융합대학원/ITRC)
 
 <li>Thanh Hoang Son Vo, Hyung-Jeong Yang, Soo-Hyung Kim, 
 "Emotionally Disentangled Talking Head Generation with Vector Quantization and Attention Fusion," 
@@ -946,7 +946,7 @@ Vol. 8, No. 5, pp. 1113-1129, Oct. 1994.
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEyODU1NzExNDAsNzQ1MjY3OTU4LDEyNT
+eyJoaXN0b3J5IjpbLTE3NjQ2MjUxMDUsNzQ1MjY3OTU4LDEyNT
 QzODA4MzksMjAyNzQ3NDY3NCwtMTQ5MDEwOTA5Niw3MjE2OTgx
 NzAsNTEyOTc3MDM4LC0xMjYwOTk3NzE0LDE2MjQzMzYwNTAsLT
 EyMjM3NTcyOTEsMTA0NTMzNjM0MiwtMTYyMTA0NzI5OSwtMjMz
