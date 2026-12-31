@@ -37,7 +37,7 @@ Korea Advanced Institute of Science and Technology, Nov. 1992. (Text in English)
 
 <ol class=space_list_kr>
 
-
+<li>Ngumimi Karen Iyortsuun, "Cross-Modal Shared-Weight Learning for Depression Detection Across Unpaired, Subject-Disjoint Datasets," 전남대학교 인공지능융합학과 박사학위논문, 2027년 2월.</li>
 
 <li>천승환, "속도 추세 회귀와 시점 근접 추정 기반의 차량 정지 예측과 운전자 하차 판별 시스템," 전남대학교 전산통계학과 박사학위논문, 2026년 2월.</li>
 
@@ -91,6 +91,11 @@ Korea Advanced Institute of Science and Technology, Nov. 1992. (Text in English)
 ### Master Thesis guidance 석사학위 논문지도
 
 <ol class=space_list_kr>
+
+
+<li>김세희, "외상 후 스트레스 장애 심각도 추정 및 선별을 위한 멀티모달 공유 프로토타입 학습,"
+전남대학교 인공지능융합학과 석사학위논문, 2027년 2월.
+</li>
 
 <li>Tran Tuan Khoi, "Wavelet-Attention Technique for Brain Tumor Classification From MRI Images,"
 전남대학교 인공지능융합학과 석사학위논문, 2026년 8월.
@@ -309,10 +314,10 @@ Korea Advanced Institute of Science and Technology, Nov. 1992. (Text in English)
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTk0MTc1NjYwNiwzMTI1ODMzNDUsLTE2Nj
-gyMjA4LDg3Mjc4ODQ2MSwxOTcxMDM4MDEsLTE5Mzc5NDcxNzUs
-NzcwMDgyNDg3LC0xODIzODU2MTM0LC0yODAwMDM0NjYsLTIwMT
-U0OTA3MTksLTIzMjgxODY5LDg5NDIxNDIwNSwxOTEzMTQxMjE1
-LC0xMzU5MTIyODY0LC0zNDEyOTA1NTUsMTY5MjgzOTUxLDE0OD
-Q3MDc0MzAsLTk2NjAwODY4Ml19
+eyJoaXN0b3J5IjpbLTE5OTQ3NjM4MTMsMTk0MTc1NjYwNiwzMT
+I1ODMzNDUsLTE2NjgyMjA4LDg3Mjc4ODQ2MSwxOTcxMDM4MDEs
+LTE5Mzc5NDcxNzUsNzcwMDgyNDg3LC0xODIzODU2MTM0LC0yOD
+AwMDM0NjYsLTIwMTU0OTA3MTksLTIzMjgxODY5LDg5NDIxNDIw
+NSwxOTEzMTQxMjE1LC0xMzU5MTIyODY0LC0zNDEyOTA1NTUsMT
+Y5MjgzOTUxLDE0ODQ3MDc0MzAsLTk2NjAwODY4Ml19
 -->
