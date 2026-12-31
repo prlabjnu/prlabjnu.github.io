@@ -10,10 +10,6 @@ nav: false
 
 <ol class=space_list_kr>
 
-<li>Ngumimi Karen Iyortsuun, Soo-Hyung Kim, Soonja Yeom, Hyung-Jeong Yang, Aera Kim,
-"Event-Level Anxiety Detection from Short-Window Heart Rate Variability,"
-Journal of Information Processing Systems, 2026년 12월. (to appear) (AI융합대학원/ITRC)
-
 
 <li>손지영, 김수형,
 "디자인 이미지에 대한 Vision Transformer 특징의 계층별 유사도 분석,"
@@ -544,10 +540,11 @@ Journal of Korea Multimedia Society, 22권, 12호, pp.1376-1384, 2019년 12월. 
 
 </ol>
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbOTU1MDg3NjQsMzc5OTk4NDU0LC0xOTI2Mz
-U2NjU4LC0xNTU2ODI3ODUxLC0xMzkwNzMxMjE1LDIwMTYzNTIy
-MzAsLTE2NDA5ODgxNTEsMjA3NzE2MjU0NiwyMTM2MTkwNjUsLT
-gyOTYxMjg3MSwxNjYzNjk5NTA2LC0xODY2OTgyNTQ1LC0xNDQ3
-MzA5OTM4LC0xOTYyNTEzMzQxLC04NzU3OTEwMDgsLTU3OTQxND
-UzMSwxMjE0MjQ3MiwtMjM3Mjk2Mzk0XX0=
+eyJoaXN0b3J5IjpbMTcxODM4MjE0NSw5NTUwODc2NCwzNzk5OT
+g0NTQsLTE5MjYzNTY2NTgsLTE1NTY4Mjc4NTEsLTEzOTA3MzEy
+MTUsMjAxNjM1MjIzMCwtMTY0MDk4ODE1MSwyMDc3MTYyNTQ2LD
+IxMzYxOTA2NSwtODI5NjEyODcxLDE2NjM2OTk1MDYsLTE4NjY5
+ODI1NDUsLTE0NDczMDk5MzgsLTE5NjI1MTMzNDEsLTg3NTc5MT
+AwOCwtNTc5NDE0NTMxLDEyMTQyNDcyLC0yMzcyOTYzOTRdfQ==
+
 -->
